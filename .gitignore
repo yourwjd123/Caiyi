@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!docs/
+!docs/guide.md
+!docs/third-party.txt
+!docs/workbench.png

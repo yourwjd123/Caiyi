@@ -1,0 +1,14 @@
+裁衣 V0.11 RC2
+
+本包包含运行本地工作台所需的 Python 运行环境、图形和资源处理库。
+各组件的原始声明保存在 licenses 目录。
+
+• 运行和打包使用 CPython 3.12、Tk 与 PyInstaller。
+• 三维界面使用 Three.js、Draco 和 meshoptimizer。
+• 游戏文件、贴图与压缩数据处理使用 UnityPy、Pillow、MessagePack、LZ4、
+  Brotli、fsspec、attrs、archspec、tpk、texture2ddecoder、etcpak 和 astc-encoder 等组件。
+• 本版不提供音频转换，未随附 FMOD 引擎。
+• 可选的丝袜边缘增强组件单独提供，不随工作台自动安装。
+
+本工具需配合用户本机安装的相应游戏及所需插件使用。游戏、插件与各模组的名称用于标明兼容对象。
+两款游戏的试穿人台均从用户本机游戏目录读取。发布包不含游戏人台网格、人物卡、参考款服装资源或测试用套装。
